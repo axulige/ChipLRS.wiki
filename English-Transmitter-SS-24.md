@@ -1,0 +1,22 @@
+Transmitter ChipLRS SS-24.
+
+Transmitter desined according with HAwkeye TX (http://dtfpv.com/en/fpv-emitter-receiver-video/433mhz-hawkeye-openlrs-uhf-system-jr-turnigy-set).
+
+Hardware:
+
+    Lenear stabiliser 1А QSKJ QS-7805 (same as HAwkeye). Input voltage 6.5-24 V;
+
+    USB chip CP2104;
+
+    RFM23BP - 1000 mWt;
+
+    Processor ATMEGA328, OPTIBOOT - bootloader!;
+
+    Three position switch (For Baychi firmware - 3 type of Power output, for OpenlrsNG - 2 type of Power output);
+
+    Micro Buzzer AAC DET402-G-1, not very loud! as usual buzzer;
+
+    Bi color LED (Red -Green);
+
+    Soft soundless button!
+
