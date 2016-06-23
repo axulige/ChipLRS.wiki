@@ -1,3 +1,5 @@
+
+***
 Передатчик ChipLRS SS-24. 
 
 Передатчик спроектирован на основе известного передатчика HAwkeye (http://dtfpv.com/en/fpv-emitter-receiver-video/433mhz-hawkeye-openlrs-uhf-system-jr-turnigy-set).
@@ -20,3 +22,4 @@
 
 - мягкая беззвучная кнопка! 
  
+***
