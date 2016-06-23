@@ -1,6 +1,6 @@
 
 ***
-Передатчик ChipLRS SS-24. 
+**Передатчик ChipLRS SS-24**. 
 
 Передатчик спроектирован на основе известного передатчика HAwkeye (http://dtfpv.com/en/fpv-emitter-receiver-video/433mhz-hawkeye-openlrs-uhf-system-jr-turnigy-set).
 
@@ -21,5 +21,7 @@
 - двух цветный светодиод (красный-зелёный);
 
 - мягкая беззвучная кнопка! 
+
+Как прошить и настроить Байчи, читать здесь https://github.com/axulige/OpenBaychiTX/wiki/4.-%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%9F%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%82%D1%87%D0%B8%D0%BA%D0%B0
  
 ***
