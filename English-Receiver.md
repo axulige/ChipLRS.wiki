@@ -14,7 +14,18 @@ SDA and SCL - support 1kOhm resistor to avoid overload!
 
 **Baychi compatible** (Russian firmware for LRS - read https://github.com/axulige/OpenBaychiTX/wiki/ENGLISH-USERS )!
 
-SBUS and Inverted SBUS for Baychi firmware!!!
+SBUS and Inverted SBUS only for Baychi firmware!!!
+
+ORANGE RX
+
+![](https://github.com/axulige/Pictures/blob/master/hk.png)
+
+Hawkeye RX
+
+![](https://github.com/axulige/Pictures/blob/master/Hawkeye9ch.png)
+
+ChipLRS RX
+
 
 
 
