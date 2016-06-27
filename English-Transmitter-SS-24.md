@@ -1,4 +1,4 @@
-Transmitter ChipLRS SS-24.
+Transmitter ChipLRS SS-24. NOT finished yet, but soooon!
 
 Transmitter desined according with HAwkeye TX (http://dtfpv.com/en/fpv-emitter-receiver-video/433mhz-hawkeye-openlrs-uhf-system-jr-turnigy-set).
 
