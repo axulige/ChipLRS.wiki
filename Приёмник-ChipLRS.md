@@ -19,7 +19,12 @@ Hawkeye RX
 
 ChipLRS RX
 
+Без фильтра
+![](https://github.com/axulige/Pictures/blob/master/DSC_0263.jpg)
 
+![](https://github.com/axulige/Pictures/blob/master/DSC_0267.jpg)
 
+**С установленным фильтром LFCN-490**
+![](https://github.com/axulige/Pictures/blob/master/DSC_0299.jpg)
 
 
