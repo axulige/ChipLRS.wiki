@@ -10,6 +10,8 @@ Hardware:
 
     RFM23BP - 1000 mWt;
 
+    Possible to mounting - Lowpass RF filter for reduced interference (LFCN-490 or LFCN-890);
+
     Processor ATMEGA328, OPTIBOOT - bootloader!;
 
     Three position switch (For Baychi firmware - 3 type of Power output, for OpenlrsNG - 2 type of Power output);
