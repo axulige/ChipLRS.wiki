@@ -26,6 +26,15 @@ Hawkeye RX
 
 ChipLRS RX
 
+Without LFCN
+![](https://github.com/axulige/Pictures/blob/master/DSC_0263.jpg)
+
+![](https://github.com/axulige/Pictures/blob/master/DSC_0267.jpg)
+
+**With LFCN-490**
+![](https://github.com/axulige/Pictures/blob/master/DSC_0299.jpg)
+
+
 
 
 
