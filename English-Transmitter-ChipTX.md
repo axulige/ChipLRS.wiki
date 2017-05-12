@@ -28,3 +28,6 @@ For Baychi firmware solder 3 central contact of  joiner (Three position switch w
 
 ![](https://github.com/axulige/Pictures/blob/master/DSC_0293.1.jpg)
 
+ChipTX pinouts
+
+![](https://github.com/axulige/Pictures/blob/master/ChipTX%20pins.jpg)
